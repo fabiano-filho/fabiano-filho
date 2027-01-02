@@ -34,8 +34,6 @@
 #### Last Public Activity
 - `2026-12-15` PR (merged) em [`fabiano-filho/long-tail-guardian`](https://github.com/fabiano-filho/long-tail-guardian)
 - `2026-12-15` PR (opened) em [`fabiano-filho/long-tail-guardian`](https://github.com/fabiano-filho/long-tail-guardian)
-- `2026-12-11` Push em [`Verobio-Team/vitrine-bioeconomia`](https://github.com/Verobio-Team/vitrine-bioeconomia)
-- `2026-12-11` Criacao de branch em [`fabiano-filho/long-tail-guardian`](https://github.com/fabiano-filho/long-tail-guardian)
 
 > Updated automatically via GitHub Actions using GitHub REST + GraphQL APIs.
 <!-- turbo:end -->
